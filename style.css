@@ -2,13 +2,13 @@
   font-family: 'Schibsted Grotesk';
   font-weight: 400 900;
   font-display: swap;
-  src: url(fonts/schibsted-grotesk.woff2) format('woff2');
+  src: url(schibsted-grotesk.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Nanum Pen Script';
   font-weight: 400;
   font-display: swap;
-  src: url(fonts/nanum-pen-script.woff2) format('woff2');
+  src: url(nanum-pen-script.woff2) format('woff2');
 }
 html {
   -webkit-text-size-adjust: 100%;

@@ -9,7 +9,7 @@ The opening goes from a pencil sketch to a wireframe, a prototype and a finished
 - `index.html`: all the text and links
 - `style.css`: colors, type and layout
 - `script.js`: the drawing and scrolling
-- `assets/`: portrait, icon and the picture shown when the link is shared
-- `fonts/`: Schibsted Grotesk and Nanum Pen Script, with their licenses
+- `portrait-*.webp`, `icon.svg`, `share.png`: portrait, icon and the picture shown when the link is shared
+- `*.woff2`: Schibsted Grotesk and Nanum Pen Script, with their licenses
 
-There is nothing to install or build. Upload the folder to any web host.
+There is nothing to install or build. Upload the files to any web host.
